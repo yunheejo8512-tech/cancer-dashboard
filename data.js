@@ -1,0 +1,1 @@
+window.CANCER_DATA = {"kpi": {"K1": 6, "K2": 282047, "K2_year": 2022, "K3": 25, "K4": 1.19}, "trend": [{"year": 2017, "count": 236725}, {"year": 2018, "count": 247251}, {"year": 2019, "count": 258121}, {"year": 2020, "count": 250521}, {"year": 2021, "count": 277523}, {"year": 2022, "count": 282047}]};
